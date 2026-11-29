@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="accessibility_service_label">Leads Manager WhatsApp Sender</string>
+    <string name="accessibility_service_description">Lets Leads Manager open WhatsApp chats, put the message you approved in the message box and press Send, one contact at a time, only while you run a batch. It only works inside WhatsApp and WhatsApp Business.</string>
+</resources>
